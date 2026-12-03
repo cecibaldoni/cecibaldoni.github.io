@@ -3,7 +3,8 @@ title: "Five questions about PKM I get constantly"
 description: "Spoiler alert: nobody actually wants to know which app I use"
 date: 2026-08-10
 categories: [PKM, note-taking]
-draft: true
+aliases:
+  - /blog/five-questions-about-PKM.html
 ---
 
 Early on, when I started running workshops on note-taking and personal knowledge management, I answered the questions I was asked. 

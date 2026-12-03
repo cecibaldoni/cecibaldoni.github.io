@@ -4,9 +4,11 @@ description: "A year ago I published my first blogpost. That was the beginning o
 date: 2026-05-08
 image: img/writing.png
 categories: [note-taking, writing]
+aliases:
+  - /blog/a-year-of-writing.html
 ---
 
-Exactly a year ago I posted [my first blogpost](https://cecibaldoni.github.io/blog/4rs.html).
+Exactly a year ago I posted [my first blogpost](https://cecibaldoni.github.io/blog/20250508-4rs.html).
 For a long time I was convinced I couldn't start a blog because I wasn't expert enough to write about anything. A year in, I'm not sure that was ever really the point.
 
 I thought long and hard about *writing* for the past week. I doubt I had any good breakthrough, but I do love a good reminiscence moment.
@@ -22,9 +24,9 @@ My confidence level was orbiting (and so was my imposter syndrome).
 Somehow I managed to shush my internal critic and have enough courage to just post what I wanted to post. That's how my first three blogposts came to be. If you are not curious enough to go have a look at them, let me summarise them for you: they are all specific resources I made because *I liked the process of making them*. I found them extremely useful for myself, so why not share it with others?
 
 Once I started thinking about it, the blog wasn't even where writing started, really.
-I've been in the academic environment for the past 8-10 years. I've been writing for most of that time. And what about Journaling? The wonderful life jacket called ["Dissertation Journal"](https://cecibaldoni.github.io/blog/dissertation-journal.html) that kept me sane and alive for almost a year while PhDing needs an honourable mention in the writing Pantheon. Isn't that writing too? Or Is writing only writing when it's shared? 
+I've been in the academic environment for the past 8-10 years. I've been writing for most of that time. And what about Journaling? The wonderful life jacket called ["Dissertation Journal"](https://cecibaldoni.github.io/blog/20251104-dissertation-journal.html) that kept me sane and alive for almost a year while PhDing needs an honourable mention in the writing Pantheon. Isn't that writing too? Or Is writing only writing when it's shared? 
 
-And the practice of writing does not only encompass the topic, but the writing itself. When I write about science, or write about my day in my journal, I can't grow and get better if I don't re-read, analyse or just grumpy my way around my own paragraphs. [Do I use too many filler words? Am I stuck with the same verbs? Do I ask too many rhetorical question?](https://cecibaldoni.github.io/blog/notetaking-part2.html) 
+And the practice of writing does not only encompass the topic, but the writing itself. When I write about science, or write about my day in my journal, I can't grow and get better if I don't re-read, analyse or just grumpy my way around my own paragraphs. [Do I use too many filler words? Am I stuck with the same verbs? Do I ask too many rhetorical question?](https://cecibaldoni.github.io/blog/20250819-notetaking-part2.html) 
 
 The more I think about it, the more I realise that writing is quite widespread in my life at the moment. Here is my completely unscientific survey of the forms writing has taken in my life, for anyone like me that feel they can write only in one style. Or not at all.
 

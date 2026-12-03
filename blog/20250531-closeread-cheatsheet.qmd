@@ -4,6 +4,8 @@ date: 2025-05-31
 description: "This post started with a talk invitation about Closeread and scrollytelling. It ended with a full demo and a printable cheatsheet, all thanks to aesthetic joy and the refusal to keep checking the same three lines of syntax."
 categories: [quarto, infographic, open resources, microblogging]
 image: img/cheatsheet-closeread-thumbnail.png
+aliases:
+  - /blog/closeread-cheatsheet.html
 ---
 
 ## How I ended up making a Closeread Cheatsheet (and a talk)

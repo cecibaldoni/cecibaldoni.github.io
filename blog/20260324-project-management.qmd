@@ -4,6 +4,8 @@ description: "This post is about project management. No, it does not offer solut
 date: 2026-03-24
 image: img/moria.png
 categories: [note-taking, PKM, project management]
+aliases:
+  - /blog/project-management.html
 ---
 
 I think about Moria from *One Piece* sometimes. 

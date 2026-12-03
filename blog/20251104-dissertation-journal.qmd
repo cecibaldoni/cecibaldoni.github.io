@@ -7,6 +7,8 @@ categories: [note-taking, PhD]
 editor: 
   markdown: 
     wrap: sentence
+aliases:
+  - /blog/dissertation-journal.html
 ---
 
 # The dissertation journal that saved my sanity

@@ -2,8 +2,9 @@
 title: "My plans for the Next Pandemic"
 description: "A list I will never be asked to deliver on, which is what makes it beautiful"
 date: 2026-09-14
-categories: [microblogging]
-draft: true
+categories: [microblogging, personal]
+aliases:
+  - /blog/next-pandemic-plans.html
 ---
 
 Every so often, while doom-scrolling from my phone, I register someone who apparently used the pandemic to do something marvelous. 

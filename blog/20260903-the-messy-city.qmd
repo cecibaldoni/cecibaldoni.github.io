@@ -4,7 +4,8 @@ description: "There was one building, and suddenly a lot of buildings."
 date: 2026-09-03
 image: ../img/ceci-city.svg
 categories: [infographic]
-draft: true
+aliases:
+  - /blog/the-messy-city.html
 ---
 
 If you've landed on my homepage, you've met the city.

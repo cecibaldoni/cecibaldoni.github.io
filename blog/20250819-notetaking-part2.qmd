@@ -4,6 +4,8 @@ description: "Part 2 of 2 - This post shows how I dived into my digital journal 
 date: 2025-08-19
 image: img/grampasimpson.gif
 categories: [PKM, note-taking]
+aliases:
+  - /blog/notetaking-part2.html
 ---
 
 # A text mining journey
@@ -12,7 +14,7 @@ In the first part of this series, I made a plot.
 
 Well ok. It was a bit more than that. It was a nice exploration of my work tasks based on self-recorded notes, and in the end… yes, I got a nice, clean plot that put my skills and enjoyment into neat little boxes.
 
-I could have stopped there, satisfied with my color-coded chart. But here's the thing about note-taking: it's addictive. And I realized the real story wasn't in the tidy, structured scores from [Part 1](https://cecibaldoni.github.io/blog/notetaking-part1.html), but was hidden in the unstructured chaos of my daily journal… the digital equivalent of a junk drawer full of brilliant ideas, and existential questions about lunch.
+I could have stopped there, satisfied with my color-coded chart. But here's the thing about note-taking: it's addictive. And I realized the real story wasn't in the tidy, structured scores from [Part 1](https://cecibaldoni.github.io/blog/20250803-notetaking-part1.html), but was hidden in the unstructured chaos of my daily journal… the digital equivalent of a junk drawer full of brilliant ideas, and existential questions about lunch.
 
 Could I find meaning in that mess? Let's find out.
 

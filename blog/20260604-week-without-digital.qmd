@@ -4,6 +4,8 @@ description: "Yes, I survived."
 date: 2026-06-04
 image: img/notetaking-thumbnail.png
 categories: [note-taking, PKM]
+aliases:
+  - /blog/week-without-digital.html
 ---
 
 If there’s one truth that governed my recent adult life, is that I’m dependent on note-taking. 
@@ -83,7 +85,8 @@ library(dplyr)
 library(tidyr)
 library(patchwork)
 
-notebook_data <- readRDS("../data/notebook_data.rds")
+notebook_data <- readRDS("../data/notebook_data.rds") %>%
+  filter(period != "After")
 col_before <- "#7a8c78"
 col_during <- "#c46e3a"
 
@@ -120,7 +123,7 @@ My guess is that the limited time span in which I avoided this practice was enou
 
 ### Everything in one place means nothing is anywhere
 
-The location problem. I talked about this in [another blogpost](https://cecibaldoni.github.io/blog/project-management.html) on how to manage different projects when they live in different media (analog, digital, sticky notes, pidgeon mail, smoke signals). To keep yourself on top of the pile you must not remember what the information is, but *where it is*.
+The location problem. I talked about this in [another blogpost](https://cecibaldoni.github.io/blog/20260324-project-management.html) on how to manage different projects when they live in different media (analog, digital, sticky notes, pidgeon mail, smoke signals). To keep yourself on top of the pile you must not remember what the information is, but *where it is*.
 
 Once you confidently build a system that has things where they belong, you drop the higher cognitive thinking and keep only the spatial navigation skills. Like a spatial map of your thoughts, but that can’t be outsourced to Google Maps.
 
@@ -174,23 +177,6 @@ Analog notes started having date entries, a title, headers and numbered sequence
 It was not as smooth as I make is sound, and somewhat the structure was a reaction rather than an active choice. 
 
 
-```{r}
-#| echo: false
-#| message: false
-#| warning: false
-
-ggplot(notebook_data, aes(x = period, y = margin_pct, fill = period)) +
-  geom_boxplot(width = 0.45, alpha = 0.85, outlier.shape = 21,
-               outlier.fill = "white", outlier.size = 2) +
-  geom_jitter(aes(color = period), width = 0.08, size = 2.2, alpha = 0.6) +
-  scale_fill_manual(values  = palette) +
-  scale_color_manual(values = palette) +
-  scale_y_continuous(labels = function(x) paste0(x, "%")) +
-  labs(title = "Margin usage",
-       y = "% of page") +
-  base_theme +
-  plot_annotation(caption  = "Not-Peer-Rewieable data collection and analysis.")
-```
 
 ### "One more thing", the doodling
 

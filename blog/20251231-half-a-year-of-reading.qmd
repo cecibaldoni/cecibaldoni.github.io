@@ -4,6 +4,8 @@ date: 2025-12-31
 description: My "end-of-the-year" reading summary. But mostly is about how I climbed up from a bookless pit.
 categories:
   - reading
+aliases:
+  - /blog/half-a-year-of-reading.html
 ---
 
 ### On realising the problem

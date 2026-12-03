@@ -3,6 +3,8 @@ title: "What to do with analog notes"
 description: "Most of them stay in the notebook. I went looking for the ones that didn't."
 date: 2026-07-02
 categories: [note-taking, PKM]
+aliases:
+  - /blog/what-to-do-with-analog-notes.html
 ---
 
 At the end of the week I spent without digital notes, I had a notebook with actual content and no reasonable plan for any of it.
@@ -52,7 +54,7 @@ That was going to be the cautionary tale, because nearly everything I found that
 The moral lesson is that the ideas that mattered had survived without ever being digitised. 
 Well, that's incomplete: there were other ideas too that I had genuinely forgotten about, those were the ones that deserved forgetting.
 
-This is roughly what the [handwriting research I mentioned last time](https://cecibaldoni.github.io/blog/week-without-digital.html) keeps gesturing at.
+This is roughly what the [handwriting research I mentioned last time](https://cecibaldoni.github.io/blog/20260604-week-without-digital.html) keeps gesturing at.
 Writing something by hand seems to do something to how it sticks, whether that is the hand itself or just the fact that you cannot scribble fast enough to stop paying attention.
 
 I can only report that my own brain, which I have spent years treating as an unreliable source and narrator, had done the archiving I assumed it could not be trusted with (good boy!).

@@ -553,7 +553,7 @@ Actually, that zombie effect only happens if you have enough melanin to fade in 
   <div class="pf-page pf-page-right pf-mid-shadow">
     
     <p class="pf-excerpt">“So, I got invited to give a talk for R-Ladies Amsterdam. About something I really, really like: scrollytelling with Quarto and Closeread.”</p>
-    <a class="pf-link" href="../blog/closeread-cheatsheet.qmd" target="_blank">Continue reading ↗</a>
+    <a class="pf-link" href="../blog/20250531-closeread-cheatsheet.qmd" target="_blank">Continue reading ↗</a>
   </div>
   <div class="pf-pen"></div>
 </div>

@@ -4,6 +4,8 @@ date: 2025-05-08
 description: "This post started with a diagram I made for a talk, and ended with a discussion that showed me just how slippery scientific terms can be."
 categories: [infographic]
 image: img/4rs-thumbnail.png
+aliases:
+  - /blog/4rs.html
 ---
 
 # Reproducible, Replicable… wait, which one was which again?

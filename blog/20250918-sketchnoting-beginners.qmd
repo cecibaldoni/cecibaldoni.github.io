@@ -4,6 +4,8 @@ description: "This post is for you if you’ve ever looked at a sketchnote and t
 date: 2025-09-18
 image: img/sketchnotes.png
 categories: [note-taking, sketchnoting]
+aliases:
+  - /blog/sketchnoting-beginners.html
 ---
 
 # So, you want to start Sketchnoting (but don’t know how)

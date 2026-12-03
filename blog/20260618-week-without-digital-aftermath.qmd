@@ -3,10 +3,11 @@ title: "A week without digital notes. The after"
 description: "A micro-update nobody asked for."
 date: 2026-06-18
 categories: [note-taking, PKM, microblogging]
-draft: true
+aliases:
+  - /blog/week-without-digital-aftermath.html
 ---
 
-A few months ago I spent a week without digital notes and measured my notebook like it owed me something. The post is [here](https://cecibaldoni.github.io/blog/week-without-digital.html), if you missed it.
+A few months ago I spent a week without digital notes and measured my notebook like it owed me something. The post is [here](https://cecibaldoni.github.io/blog/20260604-week-without-digital.html), if you missed it.
 
 I said at the end that I changed almost nothing. That was true. But "almost" has been sitting in the back of my head.
 
@@ -106,6 +107,6 @@ Whether that means the experiment worked or I just used the excuse to buy a new 
 
 ## In the end
 
-I ended the [original post](https://cecibaldoni.github.io/blog/week-without-digital.html) saying that I changed almost nothing, because that is how I felt at the time. Immediately after the self-imposed return to technology, my life felt going back to its original axis.
+I ended the [original post](https://cecibaldoni.github.io/blog/20260604-week-without-digital.html) saying that I changed almost nothing, because that is how I felt at the time. Immediately after the self-imposed return to technology, my life felt going back to its original axis.
 
 More than 8 years in research should have taught me not to wave those statement without proof: the data says something changedso it must mean that something recalibrated. Which is either the best possible outcome of an experiment or a sign I should run more of them. 

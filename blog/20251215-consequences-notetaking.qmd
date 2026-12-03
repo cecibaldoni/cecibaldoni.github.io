@@ -4,6 +4,8 @@ description: "Spoiler alert: it's about self-soothing"
 date: 2025-12-15
 image: img/sherlockholmes.gif
 categories: [microblogging, note-taking]
+aliases:
+  - /blog/consequences-notetaking.html
 ---
 
 Some days ago I was thinking about Sherlock Holmes’s "Brain Attic" theory.

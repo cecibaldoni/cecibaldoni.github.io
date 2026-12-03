@@ -4,6 +4,8 @@ description: "An experiment in structuring a TidyTuesday exploration using inter
 date: 2025-07-10
 image: https://i0.wp.com/imgs.xkcd.com/blag/doghouse_color_wheel_altered.png
 categories: [quarto]
+aliases:
+  - /blog/quartose.html
 ---
 
 ## Why I tried Quartose

@@ -38,7 +38,7 @@ I do not think there is anything like this in the whole wide web. That's because
 > *cit. me as a recalcitrant Logseq user*
 
 I have my own workflow. I can show it to you and you can try it, but I bet you will find something about it that it's just *not right*. <br>
-But then again, the internet if full of people finding their own workflow and sharing it with others (bless them).
+But then again, the internet is full of people finding their own workflow and sharing it with others (bless them).
 
 That’s when I realized: I had quietly been collecting a pretty large pile of resources that other researchers (and future me!) might find useful.
 
@@ -60,7 +60,7 @@ It includes:
 -   **Forum threads** where people talk about how they actually use PKM tools in *academia*.
 -   **Blog posts** about *real* workflows; e.g. Zotero to Obsidian, or how to organize a literature review in Logseq.
 -   **Ready-to-use vaults and templates** (some very polished, some simple but helpful).
--   **Videos and talks** that show how people think through their own systems (these are one of my personal favourite. I could listen for hours to people on youtube telling me how they structure their academic knowledge).
+-   **Videos and talks** that show how people think through their own systems (these are one of my personal favourites. I could listen for hours to people on youtube telling me how they structure their academic knowledge).
 -   **Academic papers** on knowledge graphs, note-taking, and scholarly PKM.
 
 I’ve grouped everything into categories, so it’s easy to browse or come back to later.
@@ -73,7 +73,7 @@ This might be useful if you:
 -   want to stop reinventing your reading workflow every semester (*been there, done that*)
 -   tried using Obsidian or Logseq and didn’t know where to start
 -   feel like your brain is full of articles you never quite remember at the right time
--   you have a to-read list that is longer than your 12yo Christmas wishlist
+-   have a to-read list that is longer than your 12yo Christmas wishlist
 
 Basically: if you’re a researcher trying to manage knowledge *better*, this list is for you.
 

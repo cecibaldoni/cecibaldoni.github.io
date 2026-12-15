@@ -9,20 +9,20 @@ aliases:
 ---
 
 If there’s one truth that governed my recent adult life, is that I’m dependent on note-taking. 
-Dependency being the trigger word here: I say that partly as a shamefull confession, partly as as someone showing off their badge of honor. 
+Dependency being the trigger word here: I say that partly as a shameful confession, partly as someone showing off their badge of honor. 
 
-Note-taking systems have kept me afloat and alive during my PhD time and beyond. I learned to surf the wave of knowledge and embrace the process that was always almost-done-but-not-quite-ready, to a point where I became the guru you see in front of your screen, sharing my wins and losses to other academics like me. 
+Note-taking systems have kept me afloat and alive during my PhD time and beyond. I learned to surf the wave of knowledge and embrace the process that was always almost-done-but-not-quite-ready, to a point where I became the guru you see in front of your screen, sharing my wins and losses with other academics like me. 
 I can’t really see my life without note-taking apps. 
 
 Hence, the logical question that follows can only be: **can I survive a week without note-taking apps?**
 
 ## Why this, why now
 
-This idea came to me as a result of many different conversation I had with people about using *digital vs analog* to capture thoughts. The consensus seemed to lean towards one **or** the other, and none of these conversation started from *‘let’s use both’*.
+This idea came to me as a result of many different conversations I had with people about using *digital vs analog* to capture thoughts. The consensus seemed to lean towards one **or** the other, and none of these conversations started from *‘let’s use both’*.
 
 People got confused when I replied that I do actively use both, but for different tasks. I mean, can’t we all be friends?
 
-From my side, I never understood why there should be a preference. When did the analog versus digital war started? Where is this idea of necessarily choose one coming from?
+From my side, I never understood why there should be a preference. When did the analog versus digital war start? Where is this idea of necessarily choosing one coming from?
 
 That made me think. What do I actually use one or the other for? Are the digital notes more for transcribing meetings, while the analog ones are more for free thinking? Are they interchangeable, based solely on geographic location, access to a keyboard or weather conditions? Or is the limitation cognitive? Was anything of what I was doing real? I could not sleep at night anymore, consumed by the lack of knowledge about myself.
 
@@ -32,22 +32,22 @@ If you are team paper: `digital : dependency = analog : wisdom`
 
 Or for digital nerds: `digital : productivity = analog : slowness`
 
-Being who I am, I always need opinion outside my own, and I often find them in journal articles. One [study](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2021.634158/full) out of the University of Tokyo found that writing by hand on paper activated memory-related brain regions more strongly than typing or tapping on a tablet. Encouraging, if you're team paper.
+Being who I am, I always need opinions outside my own, and I often find them in journal articles. One [study](https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2021.634158/full) out of the University of Tokyo found that writing by hand on paper activated memory-related brain regions more strongly than typing or tapping on a tablet. Encouraging, if you're team paper.
 
 But a [separate line of research](https://www.sciencedirect.com/science/article/abs/pii/S1041608022001303) complicates the picture: when note-taking style was controlled for (meaning: were you transcribing everything verbatim, or actually processing what you heard?), the medium stopped mattering nearly as much. The cognitive benefit, in other words, might have less to do with the pen in your hand and more to do with the fact that you can't type fast enough to be lazy.
 
-**Long story short**: the analog way of life might help your memory, or it might just be that you're paying more attention; and nobody's entirely sure which one it is. The best way to me to form an honest opinion is to run an experiment. Again, I am who I am.
+**Long story short**: the analog way of life might help your memory, or it might just be that you're paying more attention; and nobody's entirely sure which one it is. The best way for me to form an honest opinion is to run an experiment. Again, I am who I am.
 
 ## The Rules of the challenge
 
-No challenge is a challenge without rules to abide to and hypotheses to prove. For this reasons, I lined out the following rules: 
+No challenge is a challenge without rules to abide by and hypotheses to prove. For this reason, I lined out the following rules: 
 
 1. **No digital capture, period.** No notes app, no Obsidian or Logseq, no quick phone note, no texting myself on Whatsapp. If it's not on paper, it didn't happen. 
 2. **Existing digital notes are read-only.** This is the classic ‘Looking, but no touching’. 
 3. **No "It’s just so I don’t forget" rule.** If there’s no paper and the thought escapes, it's gone. That's the point. 
 4. **One notebook, one pen**. No elaborate analog setup as a loophole. This isn't a bullet journal rebrand, *for f_cksake*.
 
-*Disclaimer*: the following rule was added mid-challenge. If this was a real experiment I must have started again. But it was only a digital detox, so it was fine. 
+*Disclaimer*: the following rule was added mid-challenge. If this was a real experiment I would have had to start again. But it was only a digital detox, so it was fine. 
 
 5. **No photographing handwritten notes to import them digitally.** The loophole I didn’t think about before starting came to me as a junkie need on Day 2. The funny thing is that I never photographed my analog notes, ever. But after a few days without a digital outlet, I was desperate enough to make it work.
 
@@ -57,14 +57,14 @@ Going in, I was fairly confident about the shape of my suffering: I'd forget thi
 
 Thoughts would escape mid-commute with no phone to catch them. My handwriting, never particularly legible, would become an archaeological study. Handwriting notes while talking (e.g. in meetings) would slow to a crawl. I type faster than I write. *Everyone does.*
 
-The good things felt equally obvious, and I was quite arrongant about it. Everything in one place means that everything is easy to find. 
+The good things felt equally obvious, and I was quite arrogant about it. Everything in one place means that everything is easy to find. 
 And the literature, as just established, suggests that writing by hand does something useful to your memory. I was going to come out of this sharper, more present, and insufferable about it.
 
 I was wrong about everything.
 
 ## What Actually Happened
 
-![Illustration for storytelling purposes only. My handwriting have never been so neat.](img/notetaking.png)
+![Illustration for storytelling purposes only. My handwriting has never been so neat.](img/notetaking.png)
 
 ```{r}
 #| echo: false
@@ -113,7 +113,7 @@ At least for a day or two.
 Then I realised that without the option my brain became suspiciously reliable. <br> 
 It started remembering things without so much of an effort, like a responsive movement-triggered light when you enter a room. 
 
-The suspicion came from how unreliable my brain have been in the past. I always blamed it on my busyness: too many things to do, to remember. <br> 
+The suspicion came from how unreliable my brain has been in the past. I always blamed it on my busyness: too many things to do, to remember. <br> 
 But without the crutch of brain dumping, my brain could hold itself pretty well. 
 
 I know it sounds great and productivity gurus might take this as a sign to start a crusade against anything digital, but despite the clear immediate benefit, I hold some reservation on how long that can work without crashing. <br> 
@@ -170,11 +170,11 @@ Organisation popped up in my analog notebook like mushrooms after a rainy week. 
 
 The notes never had colour coding, or a specific place in the paging world, and they could not be tagged and stored and organised, defying tag stereotypes while armed with label-neutral pitchforks.
 
-Without the structure the digital tools natively gifts, the analog adopted it gladly (who am I kidding? It did not adopt it gladly, it fought for its hippie freedom at each step of the way and in the end it capitulated).
+Without the structure the digital tools natively gift, the analog adopted it gladly (who am I kidding? It did not adopt it gladly, it fought for its hippie freedom at each step of the way and in the end it capitulated).
 
 Analog notes started having date entries, a title, headers and numbered sequences imposed after I'd written across a page in three directions and needed to manufacture a reading order.
 
-It was not as smooth as I make is sound, and somewhat the structure was a reaction rather than an active choice. 
+It was not as smooth as I make it sound, and somewhat the structure was a reaction rather than an active choice. 
 
 
 

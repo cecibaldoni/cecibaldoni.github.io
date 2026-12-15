@@ -1,6 +1,6 @@
 ---
 title: "The Dissertation Journal that saved my sanity"
-description: "Doing a PhD means trying 100 systems and stick to 3. If you have to try something this year, let it be a dissertation journal"
+description: "Doing a PhD means trying 100 systems and sticking to 3. If you have to try something this year, let it be a dissertation journal"
 date: 2025-11-04
 image: img/generaldisc.png 
 categories: [note-taking, PhD]
@@ -180,7 +180,7 @@ Example entry:
 
 - Discussion done, still not completely happy with it but I guess it's better to have some suggestions on how to improve it instead of modifying it without knowing what's best.
     
-    I think the most difficult part of it it's the multifaceted (loving this word) nature of the variables, and how different explanations might interconnect. Now that I think about it I did not really talk much about chronic stress in the discussion, except on passing. That could be a bit deepened somehow, but I have to re-read the introduction and see hoe much detail I should provide.
+    I think the most difficult part of it is the multifaceted (loving this word) nature of the variables, and how different explanations might interconnect. Now that I think about it I did not really talk much about chronic stress in the discussion, except on passing. That could be a bit deepened somehow, but I have to re-read the introduction and see hoe much detail I should provide.
 ```
 
 ### The Prompts that worked
@@ -272,7 +272,7 @@ The journal gave me a place to acknowledge those feelings without judgment or th
 Actually, I feel silly writing this down because I've never been into *writing my feelings, and peace and harmony and hippie-like hairstyles with flowers*, but honestly, who cares.
 Every entry was a set of valid responses to the reality of doing difficult intellectual work, and it was part of the process I needed to move through.
 
-Writing about emotions didn't make them disappear (that would be *too conventient*) but it did make them less likely to derail my entire day or week.
+Writing about emotions didn't make them disappear (that would be *too convenient*) but it did make them less likely to derail my entire day or week.
 Once something was on the page, it somehow had less power over me; I could see it, acknowledge it, give it space, and then create some distance from it to move on to the actual work.
 
 Example:

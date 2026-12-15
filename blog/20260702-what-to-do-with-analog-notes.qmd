@@ -83,9 +83,9 @@ But there is a category that behaves a bit differently, and that is why it needs
 **The drawings**
 
 ::: {layout-ncol="2"}
-![The notebook version](img/notebook_GA.jpeg){height="300px"}
+![Pencil sketch in my notebook of a graphical abstract](img/notebook_GA.jpeg){height="300px"}
 
-![The finished piece](/img/CB-graphabstract.svg){height="300px"}
+![The finished digital graphical abstract](/img/CB-graphabstract.svg){height="300px"}
 :::
 
 And by this I mean anything from sketches and illustration ideas, to the rough plotting diagrams where I work out what a figure should even look like before I make R yell at me about it.
@@ -100,9 +100,9 @@ A sketch is just the thing it is a sketch of, and it keeps for as long as I keep
 
 Exhibit A:
 
-![The sketch for a paper figure](img/notebook_commonspecies.jpeg)
+![Pencil sketch in my notebook for a paper figure](img/notebook_commonspecies.jpeg)
 
-![The final version](../img/illustrations/common-species-paper.png)
+![The final digital version of the paper figure](../img/illustrations/common-species-paper.png)
 
 
 ## So, what to do with analog notes
@@ -118,8 +118,8 @@ I have not yet decided which is which.
 
 Bonus shrew carousel:
 
-![Panels of an Instagram carousel I made in Canva](img/notebook_carousel.jpeg)
+![Notebook sketches of the panels for an Instagram carousel](img/notebook_carousel.jpeg)
 
-![The finished carousel](img/ShrewCarousel.png)
+![The finished Instagram carousel, made in Canva](img/ShrewCarousel.png)
 
 Here is the [Instagram post!](https://www.instagram.com/p/DIqN7viN1de/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==)

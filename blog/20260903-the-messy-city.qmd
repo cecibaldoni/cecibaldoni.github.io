@@ -23,7 +23,7 @@ Enjoy!
 
 The first icon I ever made for this project was the `research` building (later on it got renamed into [Projects](../content/project.qmd), but the link was going to [Shrews](../content/shrews.qmd)).
 
-![The research building in question.](../img/icons/research.svg)
+![Isometric illustration of the research building icon.](../img/icons/research.svg)
 
 If you squint, it's modeled on the real building of the [Max Planck Institute of Animal Behaviour](https://www.google.com/maps/place/Max-Planck-Institut+f%C3%BCr+Verhaltensbiologie/@47.7664488,8.9912456,15.54z/data=!4m6!3m5!1s0x479a6269c9bad6b5:0x49210c71d76ba18e!8m2!3d47.7680247!4d8.9964188!16s%2Fg%2F1yw0_x3jm), where I worked for more than six years. At the time I drew it, there was no city and no plan for one. 
 
@@ -197,7 +197,7 @@ I fixed the numbering and went back into Inkscape to recheck, on the theory that
 To make it swing, I then realised that the actual swinging part of the banner needed to be saved on its own, otherwise the *whole* object would swing. 
 
 When do you think I realised it? Yes, there was a moment where my website had a swinging post (banner and all).
-![Look at it, swinging forever and laughing at me](../img/swinging-banner.gif)
+![Animated banner swinging back and forth. Look at it, swinging forever and laughing at me.](../img/swinging-banner.gif)
 
 Ok, the plank is the object to animate, and the banner-post must be part of the background.
 
@@ -214,7 +214,7 @@ Well, the truth is that years of coding in scss have taught me nothing on how sc
 The correct numbers were there, for real, but it was doing absolutely nothing, because a browser only obeys a position once an element is permitted to have one. 
 The line that fixed it was: `position: absolute;`. I still have no idea what these lines mean, do not ask me. The banner now swung beautifully! And at the top of every swing, a second, perfectly static banner peeked out from underneath it. Damn it!
 
-![Do you see it? It's laughing harder](../img/banner-mistake.gif)
+![Animated banner swinging, with a second static banner peeking out from underneath it. Do you see it? It's laughing harder.](../img/banner-mistake.gif)
 
 **Attempt 4: remembering the layers**
 

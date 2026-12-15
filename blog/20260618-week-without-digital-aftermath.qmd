@@ -16,6 +16,7 @@ So here's the data.
 ## Bullet points, the vengeance
 
 ```{r}
+#| fig-alt: "Bar chart of the mean number of bullet points per day before, during and after the no-digital week."
 #| echo: false
 #| message: false
 
@@ -69,6 +70,7 @@ This data didn't make it into the original post, but someone asked me about this
 
 
 ```{r}
+#| fig-alt: "Line chart of pages used per day over three weeks (before, during and after the no-digital week)."
 #| echo: false
 #| message: false
 #| warning: false

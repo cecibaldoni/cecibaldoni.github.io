@@ -20,7 +20,7 @@ I want to be clear that I'm not describing a single exchange here with one parti
 
 Here are five of those, as I've come to hear them.
 
-![](img/filter_apps.png)
+![A funnel. Loose icons (a calendar, a checklist, speech bubbles, an "ASAP!" note, a laptop, a pie chart) enter on the left, and the Obsidian and Logseq logos come out on the right.](img/filter_apps.png)
 
 ## "Which app do you use?"
 

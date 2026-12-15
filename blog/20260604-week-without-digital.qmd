@@ -140,6 +140,7 @@ You might say that it’s unintended, and it’s *oh so restraining*. Deep down 
 The lack of structure forced a resemblance of one to eventually emerge, but not before I'd rambled my way through several pages of prose and discursive thinking. This blogpost, for the first time in the history of this blog, was drafted completely by hand. It was a mess.
 
 ```{r}
+#| fig-alt: "Line chart of words written per day over 14 days: days 1 to 7 before and days 1 to 7 during the no-digital week."
 #| echo: false
 #| message: false
 #| warning: false
@@ -183,6 +184,7 @@ It was not as smooth as I make it sound, and somewhat the structure was a reacti
 The eternal struggle of *digital vs analog* starts from a single item: **doodling.** This is something I did know, of course, it’s not such a groundbreaking realisation. But it’s worth mentioning, because the amount of doodling, plotting and overall sketchnoting increased considerably.
 
 ```{r}
+#| fig-alt: "Diverging bar chart comparing the mean number of doodles and bullet points per day before and during the no-digital week."
 #| echo: false
 #| message: false
 #| warning: false

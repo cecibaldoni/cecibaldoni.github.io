@@ -16,7 +16,7 @@ What do we actually mean when we say something is reproducible? Or replicable? O
 
 A few months ago, while preparing a talk on open science (you can find the presentation [here](https://cecibaldoni.quarto.pub/open-science---rado-seminar/openscience.html#/title)), I ran into this tangle: I had reached the part about the four Rs, and, in my head, things were a bit confused. I did what I often do when something does not quite make sense: I made a visual. In this case, I wanted to map out *reliable, repeatable, reproducible*, and *replicable*, the way I had learned them. It was not meant to be a final word on anything. I just needed a clearer picture for myself.
 
-![](img/4rs.png)
+![Infographic with four colored triangles labelled Reliable (same data, same analyses), Reproducible, Replicable (new data, same analyses) and Repeatable. A cartoon of "you" and a cartoon of "others" face each other along a diagonal line.](img/4rs.png)
 
 In the infographic, I defined them like this:
 

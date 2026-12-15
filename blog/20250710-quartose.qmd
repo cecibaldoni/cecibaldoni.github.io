@@ -112,7 +112,8 @@ hist_plot <- answers |>
   ggplot(aes(x = n_answers)) +
   geom_histogram(binwidth = 1, fill = "steelblue", color = "white") +
   scale_x_log10() +
-  labs(x = "Answers per user (log scale)", y = "Number of users")
+  labs(x = "Answers per user (log scale)", y = "Number of users",
+       alt = "Histogram of the number of answers per user on a log scale: most users gave few answers, with a long tail of heavy users.")
 
 avg_plot <- answers |> 
   count(user_id, name = "n_answers") |> 
@@ -122,7 +123,8 @@ avg_plot <- answers |>
   summarise(mean_answers = mean(n_answers, na.rm = TRUE)) |> 
   ggplot(aes(x = y_chr, y = mean_answers, fill = y_chr)) +
   geom_col(show.legend = FALSE) +
-  labs(x = "Reported Y chromosome", y = "Average answers per user")
+  labs(x = "Reported Y chromosome", y = "Average answers per user",
+       alt = "Bar chart of the average number of answers per user, by reported Y chromosome.")
 
 density_plot <- answers |> 
   count(user_id, name = "n_answers") |> 
@@ -132,7 +134,8 @@ density_plot <- answers |>
   geom_density(alpha = 0.2) +
   scale_x_log10() +
   labs(x = "Answers per user (log scale)", y = "Density",
-       fill = "Y chromosome", color = "Y chromosome")
+       fill = "Y chromosome", color = "Y chromosome",
+       alt = "Density plot of answers per user on a log scale, by reported Y chromosome, with similar skewed shapes for all groups.")
 
 quarto_tabset(content = list("Histogram" = hist_plot,
                              "Average by Y chromosome" = avg_plot,
@@ -158,6 +161,7 @@ Color perception is often assumed to be universal, but of course, it isn’t.
 Let’s take a quick look at how many participants reported being colorblind:
 
 ```{r}
+#| fig-alt: "Bar chart of the number of users who are colorblind, not colorblind or unknown."
 #| fig-cap: "Colorblindness status"
 users |> 
   mutate(cb_status = factor(case_when(colorblind == 1 ~ "Colorblind",
@@ -188,7 +192,8 @@ users |>
   scale_fill_manual(values = c("Colorblind" = "#E41A1C", "Not colorblind" = "#377EB8", "Unknown" = "#4DAF4A")) +
   labs(x = "Colorblindness Status",
        y = "Spam Probability",
-       fill = NULL) 
+       fill = NULL,
+       alt = "Boxplots of spam probability by colorblindness status.") 
 
 users |>
   mutate(y_chr = factor(case_when(y_chromosome == 1 ~ "Y",
@@ -197,7 +202,8 @@ users |>
   ggplot(aes(x = y_chr, y = spam_prob, fill = y_chr)) +
   geom_boxplot(outlier.alpha = 0.1) +
   scale_fill_manual(values = c("Y" = "#E41A1C", "No Y" = "#377EB8", "Unknown" = "#4DAF4A")) +
-  labs(x = "Reported Y Chromosome", y = "Spam Probability", fill = NULL)
+  labs(x = "Reported Y Chromosome", y = "Spam Probability", fill = NULL,
+       alt = "Boxplots of spam probability by reported Y chromosome.")
 
 ```
 
@@ -207,6 +213,7 @@ users |>
 Could the type of monitor affect color perception or how people respond?
 
 ```{r}
+#| fig-alt: "Bar chart of the number of users by monitor type, with LCD the most common."
 #| fig-cap: "Monitor type vs number of users"
 users |> 
   mutate(monitor = fct_lump(monitor, n = 3)) |>

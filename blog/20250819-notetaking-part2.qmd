@@ -18,7 +18,7 @@ I could have stopped there, satisfied with my color-coded chart. But here's the 
 
 Could I find meaning in that mess? Let's find out.
 
-![The gif i was looking for in the previous part, with Grampa Simpson thinking back and finding only static noise](img/grampasimpsonwide.gif)
+![The gif I was looking for in the previous part, with Grampa Simpson thinking back and finding only static noise](img/grampasimpsonwide.gif)
 
 *Small notes before we begin:*
 
@@ -101,7 +101,7 @@ After running this, you're left with a data frame. But it's not pretty: it's a r
 
 Here is an example of how it might look like, built with some fake entries:
 
-![](img/note-taking2_1.png)
+![R console output showing a tibble named fake_entries with 5 rows and columns date, file, tag and entry_text. The text contains raw Logseq markup such as tabs, newlines and tags.](img/note-taking2_1.png)
 
 There are several problems when you import this from Logseq into R. If you like Logseq for its block structure, know that that becomes your nightmare. If you add new lines, or tags, or any other plugin feature, they are all gonna be *written there*.
 
@@ -169,7 +169,7 @@ words_counted  %>%
   geom_col()
 ```
 
-![](img/most-used-words1.svg)
+![Bar chart of the most frequent words in my journal entries, with "time" at the top.](img/most-used-words1.svg)
 
 Fun fact! From my own entries the most used word was "Time". Which I found very intriguing.
 
@@ -208,7 +208,7 @@ ggplot(sentiment, aes(x = date, y = sentiment_score)) +
 
 ```
 
-![](img/sentiment-score1.svg)
+![Plot of the sentiment score of my journal entries over time, with a visible gap.](img/sentiment-score1.svg)
 
 Is it my impression or is there a bit of a gap? How come?
 
@@ -290,7 +290,7 @@ ggplot(sentiment, aes(x = date, y = sentiment_score)) +
   labs(x = "Date", y = "Sentiment Score")
 ```
 
-![](img/sentiment-score2.svg)
+![The same sentiment plot after adding the dissertation entries, with no gap.](img/sentiment-score2.svg)
 
 This seems about right! I am happy I left the tags in the dataset now, I could see the evolution of my journaling, from `moodlog` to `journaling`, with a big sidetrack project in the middle!
 
@@ -313,7 +313,7 @@ words_counted  %>%
   geom_col()
 ```
 
-![](img/most-used-words2.svg)
+![Bar chart of the most frequent words after including the dissertation entries.](img/most-used-words2.svg)
 
 After including my dissertation entries, the word frequency analysis had completely changed. My most used word was not `time` anymore, but `paper`.
 
@@ -344,7 +344,7 @@ positive_negative_words %>%
 #LOL shrew is a NEGATIVE word XD 
 ```
 
-![](img/word-cloud.png)
+![Comparison word cloud. Negative words in red (problem, wrong, overwhelmed, fear, hard, shrew) and positive words in blue (like, work, good, better, great, progress).](img/word-cloud.png)
 
 This is where things get both interesting and messy.
 
@@ -411,9 +411,9 @@ ggplot(week_sentiment, aes(x = day_of_week, y = avg_sentiment, fill = day_of_wee
   )
 ```
 
-![](img/weekdays.svg)
+![Bar chart of average sentiment by day of the week (weekdays only), lowest on Friday.](img/weekdays.svg)
 
-![](img/week.svg)
+![Bar chart of average sentiment by day of the week including the weekend, with a sharp rise on Sunday.](img/week.svg)
 
 *Side note: If you are wondering about the weeknames, just know they are in German!*
 
@@ -444,7 +444,7 @@ stop_words_counted %>%
   geom_col()
 ```
 
-![](img/stop-words.svg)
+![Bar chart of the most used stop words, led by "I" and "the".](img/stop-words.svg)
 
 Ok, using the whole stop-words dataset might not have much information. The fact that “I” and "the" are the most used ones doesn’t tell me much on its own.
 
@@ -477,7 +477,7 @@ stop_words_counted %>%
 
 ```
 
-![](img/1.svg) ![](img/2.svg) ![](img/3.svg) ![](img/4.svg)
+![Bar chart of my most used modal verbs.](img/1.svg) ![Bar chart of my most used pronouns.](img/2.svg) ![Bar chart of my most used conjunctions.](img/3.svg) ![Bar chart of my most used time transition words.](img/4.svg)
 
 ## Chapter 5: The road not taken (aka: other methods)
 

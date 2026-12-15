@@ -155,6 +155,7 @@ fake_reflections <- tibble::tribble(~task, ~feeling_score, ~enjoyment, ~skill, ~
 Nice! Now I can extract the information and plot it!
 
 ```{r}
+#| fig-alt: "Scatter plot of enjoyment against skill for fake work tasks, coloured by tag."
 #| echo: true
 #| warning: false
 
@@ -237,6 +238,7 @@ This is still a working system. I am not sure yet what I want to prioritize: the
 This whole process taught me a crucial lesson: building and refining the note-taking system was the self-reflection. The journey of wrestling with my messy data forced me to define what I do, how I categorize my work. And in the end, I finally got my plot!
 
 ```{r}
+#| fig-alt: "Scatter plot of enjoyment against skill (both 0 to 10), split by dashed lines into four zones: Zone of Genius (high skill, high enjoyment), Burnout Zone (high skill, low enjoyment), Growth Zone (low skill, high enjoyment) and Toil Zone (low skill, low enjoyment)."
 #| echo: true
 #| warning: false
 

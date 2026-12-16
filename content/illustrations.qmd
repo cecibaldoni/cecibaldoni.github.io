@@ -89,6 +89,7 @@ You can support my work or request a **custom commission** (graphical abstracts,
   <img src="../img/illustrations/ceci_shirt.png" class ="tile small">
   <img src="../img/illustrations/shrew-tshirt-round.png" class ="tile small">
   <img src="../img/illustrations/Logo.png" class ="tile small">
+  <img src="../img/illustrations/replication-checker-social.png" class ="tile small" alt="Zotero Replication Checker icon: a castle tower circled by two red arrows linking a document and a database">
 </div>
 ```
 
